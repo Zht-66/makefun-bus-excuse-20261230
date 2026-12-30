@@ -1,0 +1,1 @@
+print("Sorry — I saw you waving under the 'request stop' sign, but the cord had already been pulled twice for the next corner, so I assumed your stop was covered and only realized my mistake when you were shrinking in my mirror.")
